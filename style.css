@@ -1,0 +1,511 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(0, 0, 33);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    height: 70px;
+    background-color: rgb(18, 18, 62);
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav ul li{
+    list-style: none;
+    margin: 0 23px;
+
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li a:hover{
+    color: rgb(153, 153, 226);
+    font-size: 1.01rem;
+    text-decoration: underline;
+}
+
+.left{
+    font-size: 1.5rem;
+}
+
+/* Hero Section */
+
+.firstsection{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 200px 0;
+}
+
+.firstsection > div{
+    width: 30%;
+}
+
+.leftsection{
+    font-size: 2.2rem;
+}
+.leftsection .buttons{
+    padding: 50px 0;
+}
+.leftsection .btn{
+    padding: 12px;
+    background: #1e2167;
+    color: white;
+    border: 2px solid white;
+    border-radius: 9px;
+    font-size: 20px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.rightsection img{
+    width: 80%;
+}
+
+.purple{
+    color: rgb(170, 107, 228);
+}
+
+#element{
+    color: rgb(170, 107, 228);
+}
+
+/* Normal line */
+main hr{
+    border: 0;
+    background: #9c97f1;
+    height: 1.2px;
+    margin: 60px 84px;
+}
+
+/* About section */
+.about{
+    text-align: center;
+}
+.about h2{
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: rgb(170, 107, 228);
+}
+.about p{
+    max-width: 700px;
+    font-size: 1.2rem;
+    margin: auto;
+}
+
+/* Education Section */
+.education{
+    margin-top: 30px;
+    text-align: center;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.education h2 {
+    color: rgb(170, 107, 228);;
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.education-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.edu-card {
+    background:#1e293b;
+    color: #ccc;
+    padding: 20px 100px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 800px;  
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    text-align: left; 
+}
+
+.edu-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.5);
+}
+
+.edu-card h4 {
+    margin-bottom: 10px;
+    color: #fff;
+    font-size: 1.2rem; 
+}
+
+.edu-card p {
+    margin: 5px 0;
+    font-size: 1rem; 
+    line-height: 1.4;
+}
+
+/* Skills */
+.skills h2{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: rgb(170, 107, 228);
+}
+.skills-list{
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 40px; 
+    text-align: center;
+    margin: 40px 120px;
+}
+.skills-list div{
+    background: #0f172a; 
+    padding: 20px; 
+    border-radius: 10px;
+    transition: 0.3s; 
+    font-weight: 500;
+}
+.skills-list div:hover{ 
+    background: #38bdf8; 
+    color: #0f172a; 
+}
+
+/* Internships */
+.internships h2{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: rgb(170, 107, 228);
+}
+.internship-card{
+    background: #1e293b; 
+    padding: 40px;
+    margin: 40px 90px;
+    border-radius: 12px;
+    margin-bottom: 20px; 
+    transition: 0.3s;
+
+}
+.internship-card:hover{ 
+    transform: translateY(-5px); 
+}
+
+/* Projects */
+.projects h2{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: rgb(170, 107, 228);
+}
+.project-grid {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin: 40px 100px;
+}
+.project-card {
+    background: #1e293b; 
+    padding: 50px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+.project-card a{
+    text-decoration: none;
+}
+.project-card:hover{ 
+    transform: translateY(-5px); 
+}
+.project-card a{ 
+    color: #38bdf8; 
+    font-weight: bold; 
+    display: block; 
+    margin-top: 8px; 
+}
+
+/* Contact */
+.contact h2{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: rgb(170, 107, 228);
+}
+.contact form{
+    max-width: 500px; 
+    margin: auto; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px;
+}
+.contact input, .contact textarea {
+    padding: 12px; 
+    border-radius: 10px; 
+    border: none; 
+    outline: none;
+    background: #1e293b; 
+    color: #f1f5f9;
+}
+.contact button{ 
+    align-self: center; 
+}
+.contact .btn{
+    padding: 12px 24px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 30px;
+    color: #0f172a;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Footer Section */
+.footer {
+    text-align: center; 
+    padding: 20px; 
+    background: #0f172a;
+    border-top: 1px solid #1e293b; 
+    margin-top: 30px;
+}
+
+.footer p{
+    margin-top: 10px;
+}
+.footer a{
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer a:hover{
+    color: #38bdf8;
+    font-size: 1.1rem;
+}
+
+/* Scroll-to-top button */
+#scrollTopBtn {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    padding: 10px 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 50%;
+    background: #38bdf8;
+    color: #0f172a;
+    cursor: pointer;
+    display: none;
+    z-index: 100;
+}
+#scrollTopBtn:hover {
+    background: #0ea5e9;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+    .firstsection {
+        margin: 150px 0;
+    }
+    
+    .skills-list {
+        margin: 40px 80px;
+        gap: 30px;
+    }
+    
+    .project-grid {
+        margin: 40px 80px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .firstsection {
+        flex-direction: column;
+        text-align: center;
+        margin: 120px 0 80px;
+    }
+    
+    .firstsection > div {
+        width: 80%;
+    }
+    
+    .leftsection {
+        font-size: 1.8rem;
+        margin-bottom: 40px;
+    }
+    
+    .rightsection img {
+        width: 60%;
+    }
+    
+    .skills-list {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        margin: 40px 60px;
+        gap: 20px;
+    }
+    
+    .internship-card {
+        margin: 30px 60px;
+        padding: 30px;
+    }
+    
+    .project-grid {
+        margin: 40px 60px;
+        gap: 30px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+    }
+    
+    .left {
+        margin-bottom: 15px;
+        font-size: 1.3rem;
+    }
+    
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    nav ul li {
+        margin: 5px 15px;
+    }
+    
+    .firstsection > div {
+        width: 90%;
+    }
+    
+    .leftsection {
+        font-size: 1.5rem;
+    }
+    
+    .skills-list {
+        margin: 40px 40px;
+        grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+        gap: 15px;
+    }
+    
+    .internship-card {
+        margin: 25px 40px;
+        padding: 25px;
+    }
+    
+    .project-grid {
+        margin: 40px 40px;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .education-cards {
+        padding: 0 20px;
+    }
+    
+    .edu-card {
+        padding: 20px 30px;
+    }
+    
+    main hr {
+        margin: 40px 20px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .leftsection {
+        font-size: 1.3rem;
+    }
+    
+    .leftsection .buttons {
+        padding: 30px 0;
+    }
+    
+    .btn {
+        padding: 10px 20px;
+        font-size: 16px;
+        display: block;
+        margin: 10px auto;
+        width: 200px;
+    }
+    
+    .skills-list {
+        margin: 30px 20px;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+    
+    .skills-list div {
+        padding: 15px 10px;
+        font-size: 14px;
+    }
+    
+    .internship-card {
+        margin: 20px 20px;
+        padding: 20px;
+    }
+    
+    .project-grid {
+        margin: 30px 20px;
+    }
+    
+    .project-card {
+        padding: 30px 20px;
+    }
+    
+    .edu-card {
+        padding: 15px 20px;
+    }
+    
+    .contact form {
+        margin: 0 20px;
+    }
+    
+    #scrollTopBtn {
+        bottom: 20px;
+        right: 20px;
+        padding: 8px 12px;
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    nav ul li {
+        margin: 5px 10px;
+    }
+    
+    .left {
+        font-size: 1.1rem;
+    }
+    
+    .leftsection {
+        font-size: 1.1rem;
+    }
+    
+    .skills-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .btn {
+        width: 180px;
+        font-size: 14px;
+    }
+}
